@@ -1,0 +1,22 @@
+/* Scoped Vice City palette; main Loot & Latency pages are unchanged. */
+body.vice-city{--lime:#ff83d0;--lime-dark:#ef65b8;--line:#624875;--surface:#261c39;--ink:#fff2ff;--muted:#cdbfdd;--dark:#180e2b;--dark2:#2a1740;--bg:#170f28;background:radial-gradient(ellipse at 90% 0%,#49264c 0%,transparent 55%),var(--bg);color:var(--ink)}
+.vice-city .site-header,.vice-city .site-footer{background:#180e29;border-color:#553968}
+.vice-city .site-header .brand-mark{filter:none}
+.vice-city .article-hero,.vice-city .db-hero{background:linear-gradient(120deg,#241238,#472349 55%,#165466);border-bottom:1px solid #684a82}
+.vice-city .db-hero{padding:36px 24px;border-radius:15px;margin-top:22px}
+.vice-city .eyebrow,.vice-city .lime-period,.vice-city .article-body a:not(.button),.vice-city .db-copy strong,.vice-city .db-copy small,.vice-city .db-hero h1 span,.vice-city .map-note a,.vice-city .map-info a,.vice-city .secret-card a,.vice-city .secret-notes a,.vice-city .tr-item a,.vice-city .tr-notes a,.vice-city .tr-intro a,.vice-city .ll-catalog a,.vice-city .ll-code-label{color:#67ede2}
+.vice-city .article-body p,.vice-city .article-body li,.vice-city .map-note,.vice-city .db-status,.vice-city .ll-cat-status{color:#d9cce5}
+.vice-city .db-card,.vice-city .db-controls button,.vice-city .tr-summary,.vice-city .tr-item,.vice-city .tr-cat,.vice-city .secret-card,.vice-city .ll-catalog,.vice-city .ll-cat-entry,.vice-city .ll-code,.vice-city .map-card{background:#261a38;border-color:#624875;color:#fff2ff}
+.vice-city .db-symbol{background:linear-gradient(135deg,#492359,#1a5265);color:#ff9ad7}
+.vice-city .db-card:hover,.vice-city .db-card:focus-visible,.vice-city .tr-cat[aria-pressed=true],.vice-city .map-tabs button[aria-pressed=true]{border-color:#ff83d0;outline-color:#ff83d0}
+.vice-city .db-controls button[aria-pressed=true],.vice-city .tr-mark[aria-pressed=true],.vice-city .ll-cat-button,.vice-city .ll-code button,.vice-city .button-primary,.vice-city .header-cta,.vice-city .map-tabs button[aria-pressed=true]{background:#ff83d0;color:#20102d!important;border-color:#ff83d0}
+.vice-city .tr-mark,.vice-city .tr-btn,.vice-city .pin-link{background:#332344;color:#89f2eb;border-color:#63d9d0}
+.vice-city .tr-summary strong,.vice-city .treasure-table th,.vice-city .rare-table th,.vice-city .ll-cat-label{color:#ff9ad7}
+.vice-city progress{accent-color:#f97cce!important}
+.vice-city input[type=search],.vice-city select{background:#251936;color:#fff2ff;border-color:#73548b}
+.vice-city .site-footer a,.vice-city .tr-item small,.vice-city .tr-cat span{color:#d6c3e5}
+.vice-city .vc-cover{width:100%;height:auto;max-height:340px;object-fit:cover;display:block;border-radius:14px;border:1px solid #80539c;margin:12px 0 24px}
+.vice-city .ll-code{border-left-color:#ff83d0}
+.vice-city .treasure-table td,.vice-city .rare-table td{border-color:#624875}
+.vice-city .article-body a.button,.vice-city .treasure-cta a{border-color:#ff83d0}
+.vice-city :focus-visible{outline-color:#67ede2}
