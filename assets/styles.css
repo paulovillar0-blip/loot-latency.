@@ -34,3 +34,8 @@
 .hero-visual{min-height:0;padding:15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Shared neon brand identity */
+.site-header .brand-mark{background: url("./Logo%20Gamer%20Neon%20Loot%20%26%20Latency.png") center/contain no-repeat !important;width:64px;height:64px;flex:0 0 64px;border:0;box-shadow:none;border-radius:8px;font-size:0;color:transparent;overflow:hidden;}
+.site-header .brand-mark>*{visibility:hidden}.site-header .brand-mark::before,.site-header .brand-mark::after{display:none!important}
+@media(max-width:640px){.site-header .brand-mark{width:46px;height:46px;flex-basis:46px}}
