@@ -61,3 +61,6 @@ body{background:var(--bg);color:var(--ink)}a:hover{color:var(--lime)}
 .article-body a:not(.button){color:#9dff32}.article-body a:not(.button):hover{color:#c8ff8e}
 :focus-visible{outline-color:var(--lime)}
 @media(max-width:800px){.mobile-nav{background:#0b130d}}
+
+/* ExitLag recommendation */
+.article-body .exitlag-banner{box-sizing:border-box;margin:32px 0;padding:clamp(18px,4vw,30px);border:1px solid #76343b;border-inline-start:4px solid #ff4655;border-radius:16px;background:linear-gradient(135deg,#171419,#24171d);color:#fff;overflow-wrap:anywhere}.exitlag-brand{display:inline-block;font-size:1.1rem;font-weight:900;letter-spacing:.12em;color:#ff6975}.article-body .exitlag-heading{font-size:clamp(23px,4vw,30px);line-height:1.25;margin:12px 0;color:#fff}.article-body .exitlag-copy{color:#f2e6e8;margin:0 0 18px}.article-body .exitlag-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 20px;background:#bc2335;color:#fff!important;border-radius:9px;font-weight:800;text-decoration:none;max-width:100%;box-sizing:border-box}.article-body .exitlag-cta:hover{background:#a51d2d;color:#fff!important}.article-body .exitlag-note{font-size:.85rem;line-height:1.5;color:#d6c4c8;margin:14px 0 0}.exitlag-cta:focus-visible{outline:3px solid #fff;outline-offset:4px}
